@@ -1,2 +1,2 @@
 # mi-primer-repositorio
-mi primer repositorio en github
+este es mi primer repositorio en github
